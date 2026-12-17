@@ -1,7 +1,7 @@
 // src/components/KioskForm.js
 import React, { useState, useEffect } from 'react';
 import emailjs from '@emailjs/browser';
-//import { SignedIn, SignedOut, SignInButton, UserButton } from "@clerk/clerk-react";
+//import { SignedIn, SignedOut, SignInButton, UserButton } from "@clerk/react";
 
 
 const KioskForm = () => {
